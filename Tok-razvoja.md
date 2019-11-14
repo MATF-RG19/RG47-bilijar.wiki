@@ -2,7 +2,7 @@
 
 Uradjeno iscrtavanje stola i navigacija kamere (takodje i iscrtavanje nekoliko kugli radi estetskog testiranja).
 
-![](https://i.imgur.com/mi63Nax.png)
+![](https://i.imgur.com/b3VJY8S.png)
 
 Planovi za sledecu nedelju:
 
