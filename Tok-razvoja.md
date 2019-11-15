@@ -1,4 +1,4 @@
-**1. nedelja **
+_**1. nedelja**_
 
 Uradjeno iscrtavanje stola i navigacija kamere (takodje i iscrtavanje nekoliko kugli radi estetskog testiranja).
 
