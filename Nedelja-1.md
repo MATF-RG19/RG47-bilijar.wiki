@@ -1,7 +1,4 @@
-_**1. nedelja**_
-
 Uradjeno iscrtavanje stola i navigacija kamere (takodje i iscrtavanje nekoliko kugli radi estetskog testiranja).
-1. nedelja slike
 ![](https://raw.githubusercontent.com/MATF-RG19/RG47-bilijar/master/slike/01_1.png)
 ![](https://raw.githubusercontent.com/MATF-RG19/RG47-bilijar/master/slike/01_2.png)
 ![](https://raw.githubusercontent.com/MATF-RG19/RG47-bilijar/master/slike/01_3.png)
