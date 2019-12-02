@@ -1,6 +1,6 @@
 * Uradjena obrada kolizija (treba popraviti par stvari, pise dole)
 * Dodato pocetno osvetljenje, takodje podlozno promenama
-* Iscrtane rupe, za sada samo kao krugovi
+* Iscrtane rupa, za sada samo kao krugovi
 * Iscrtane mantinele
 
 ![](https://raw.githubusercontent.com/MATF-RG19/RG47-bilijar/master/slike/04_2.gif)
